@@ -41,7 +41,7 @@
   Gosto de estudar matemática, lógica e comportamento humano.
 </p>
 
-<h2>Atualmente aprendendo:</h2>
+<h3>Atualmente aprendendo:</h3>
 
 <div>
   <img align="center" alt="gmilanezz-sql" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
@@ -50,7 +50,7 @@
 
 ##
 
-  <img src="https://flagcdn.com/w40/us.png" width="24" alt="USA flag">
+ <h1 style="font-size: 3rem; font-family: 'Inter', sans-serif; font-weight: 600;">Gabriel Milanez' breef:</h1> <img src="https://flagcdn.com/w40/us.png" width="24" alt="USA flag">
 
 <p>
   Hello there! My name is Gabriel Milanez, but you can simply call me Milanez. I'm 18 years old, born and raised in São Paulo, Brazil <img src="https://flagcdn.com/w40/br.png" width="20" alt="Brazil flag">. I graduated from FIAP School with a technical high school diploma in Computing, and I'm currently pursuing an associate degree in Cybersecurity at FIAP. <strong>Throughout my learning journey, I've contributed to the financial and professional growth of auto repair shops, retail stores, and personal trainers through software creation and development.</strong> Below are some of my most notable projects:
@@ -90,7 +90,7 @@
   I enjoy studying mathematics, logic, and human behavior.
 </p>
 
-<h2>Currently learning:</h2>
+<h3>Currently learning:</h3>
 <div>
   <img align="center" alt="gmilanezz-sql" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
   <img align="center" alt="gmilanezz-python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
