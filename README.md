@@ -4,10 +4,8 @@
 </h1>
 <img src="https://flagcdn.com/w40/br.png" width="20" alt="Brazil flag">
 <p>
-  Tenho 18 anos, sou formado no ensino médio técnico em Informática pela FIAP School e atualmente curso tecnólogo em Cibersegurança na FIAP. <strong>Ao longo da minha trajetória de aprendizado, contribuí para o crescimento financeiro e profissional de oficinas mecânicas, lojas e profissionais de educação física por meio da criação e do desenvolvimento de softwares. Abaixo estão alguns dos meus projetos mais relevantes:</strong>
+  Tenho 18 anos, sou formado no ensino médio técnico em Informática pela FIAP School e atualmente curso tecnólogo em Cibersegurança na FIAP. <strong>Ao longo da minha trajetória de aprendizado, contribuí para o crescimento financeiro e profissional de oficinas mecânicas, lojas e profissionais de educação física por meio da criação e do desenvolvimento de softwares.</strong> Abaixo estão alguns dos meus projetos mais relevantes:
 </p>
-
-<h2>Projetos</h2>
 
 <p>
   <strong>Lala Store VIP</strong><br>
@@ -37,9 +35,9 @@
 <h2>Curiosidades</h2>
 <p>
   Apresentei o <strong>SoNota</strong>, TCC do meu ensino médio técnico, que foi selecionado entre os 7 melhores projetos da banca final.<br><br>
-  Fui recomendado pela FIAP School por ajudar alunos com dificuldades em inglês.<br><br>
-  Fiz aulas particulares de <strong>inglês por 3 anos</strong>. Hoje, converso, compreendo e leio em nível avançado.<br><br>
-  Durante os meus 3 anos de ensino médio, fui desafiado a desenvolver um aplicativo ou site diferente a cada ano.<br><br>
+  Fui recomendado pela FIAP School por ajudar alunos com dificuldades em inglês.
+  Fiz aulas particulares de <strong>inglês por 3 anos</strong>. Hoje, converso, compreendo e leio em nível avançado.
+  Durante os meus 3 anos de ensino médio, fui desafiado a desenvolver um aplicativo ou site diferente a cada ano.
   Gosto de estudar matemática, lógica e comportamento humano.
 </p>
 
@@ -55,10 +53,8 @@
   <img src="https://flagcdn.com/w40/us.png" width="24" alt="USA flag">
 
 <p>
-  Hello there! My name is Gabriel Milanez, but you can simply call me Milanez. I'm 18 years old, born and raised in São Paulo, Brazil <img src="https://flagcdn.com/w40/br.png" width="20" alt="Brazil flag">. I graduated from FIAP School with a technical high school diploma in Computing, and I'm currently pursuing an associate degree in Cybersecurity at FIAP. <strong>Throughout my learning journey, I've contributed to the financial and professional growth of auto repair shops, retail stores, and personal trainers through software creation and development. Below are some of my most notable projects:</strong>
+  Hello there! My name is Gabriel Milanez, but you can simply call me Milanez. I'm 18 years old, born and raised in São Paulo, Brazil <img src="https://flagcdn.com/w40/br.png" width="20" alt="Brazil flag">. I graduated from FIAP School with a technical high school diploma in Computing, and I'm currently pursuing an associate degree in Cybersecurity at FIAP. <strong>Throughout my learning journey, I've contributed to the financial and professional growth of auto repair shops, retail stores, and personal trainers through software creation and development.</strong> Below are some of my most notable projects:
 </p>
-
-<h2>Projects</h2>
 
 <p>
   <strong>Lala Store VIP</strong><br>
@@ -88,9 +84,9 @@
 <h2>Fun Facts</h2>
 <p>
   I presented <strong>SoNota</strong>, my technical high school final project, which was selected as one of the 7 best projects in the final evaluation.<br><br>
-  I was recommended by FIAP School for helping students who struggled with English.<br><br>
-  I took <strong>private English lessons for 3 years</strong>. Today, I can speak, understand, and read English at an advanced level.<br><br>
-  Throughout my 3 years of high school, I was challenged to develop a different app or website each year.<br><br>
+  I was recommended by FIAP School for helping students who struggled with English.
+  I took <strong>private English lessons for 3 years</strong>. Today, I can speak, understand, and read English at an advanced level.
+  Throughout my 3 years of high school, I was challenged to develop a different app or website each year.
   I enjoy studying mathematics, logic, and human behavior.
 </p>
 
