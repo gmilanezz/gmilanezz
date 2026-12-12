@@ -47,8 +47,6 @@
   <img align="center" alt="gmilanezz-python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
 </div>
 
-##
-
  <h1 style="font-size: 3rem; font-family: 'Inter', sans-serif; font-weight: 600;"><img src="https://flagcdn.com/w40/us.png" width="24" alt="USA flag"> Gabriel Milanez' breef:</h1>
 
 <p>
