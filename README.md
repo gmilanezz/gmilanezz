@@ -85,7 +85,7 @@
   <a href="https://www.pedroromani.com.br" target="_blank">www.pedroromani.com.br</a>
 </p>
 
-<h2><img src="https://flagcdn.com/w40/us.png" width="20" alt="USA flag"> Fun Facts</h2>
+<h2>Fun Facts</h2>
 <p>
   I presented <strong>SoNota</strong>, my technical high school final project, which was selected as one of the 7 best projects in the final evaluation.<br><br>
   I was recommended by FIAP School for helping students who struggled with English.<br><br>
