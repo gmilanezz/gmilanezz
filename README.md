@@ -1,6 +1,6 @@
 
 <h1 style="font-size: 3rem; font-family: 'Inter', sans-serif; font-weight: 600;">
-  Resumo do Gabriel Milanez <img src="https://flagcdn.com/w40/br.png" width="20" alt="Brazil flag"> | <img src="https://flagcdn.com/w40/us.png" width="24" alt="USA flag"> Read my README below in english:
+  Resumo do Gabriel Milanez <img src="https://flagcdn.com/w40/br.png" width="20" alt="Brazil flag"> <br> <img src="https://flagcdn.com/w40/us.png" width="24" alt="USA flag"> Read my README below in english:
 </h1>
 <img src="https://flagcdn.com/w40/br.png" width="20" alt="Brazil flag">
 <p>
