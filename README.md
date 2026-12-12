@@ -32,8 +32,8 @@
   <a href="https://www.pedroromani.com.br" target="_blank">www.pedroromani.com.br</a>
 </p>
 
-<h2>Curiosidades</h2>
 <p>
+  Curiosidades:<br>
   Apresentei o <strong>SoNota</strong>, TCC do meu ensino médio técnico, que foi selecionado entre os 7 melhores projetos da banca final.<br><br>
   Fui recomendado pela FIAP School por ajudar alunos com dificuldades em inglês.
   Fiz aulas particulares de <strong>inglês por 3 anos</strong>. Hoje, converso, compreendo e leio em nível avançado.
@@ -41,7 +41,7 @@
   Gosto de estudar matemática, lógica e comportamento humano.
 </p>
 
-<h3>Atualmente aprendendo:</h3>
+<p>Atualmente aprendendo:</p>
 
 <div>
   <img align="center" alt="gmilanezz-sql" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
@@ -50,7 +50,7 @@
 
 ##
 
- <h1 style="font-size: 3rem; font-family: 'Inter', sans-serif; font-weight: 600;">Gabriel Milanez' breef:</h1> <img src="https://flagcdn.com/w40/us.png" width="24" alt="USA flag">
+ <h1 style="font-size: 3rem; font-family: 'Inter', sans-serif; font-weight: 600;">Gabriel Milanez' breef:<img src="https://flagcdn.com/w40/us.png" width="24" alt="USA flag"></h1>
 
 <p>
   Hello there! My name is Gabriel Milanez, but you can simply call me Milanez. I'm 18 years old, born and raised in São Paulo, Brazil <img src="https://flagcdn.com/w40/br.png" width="20" alt="Brazil flag">. I graduated from FIAP School with a technical high school diploma in Computing, and I'm currently pursuing an associate degree in Cybersecurity at FIAP. <strong>Throughout my learning journey, I've contributed to the financial and professional growth of auto repair shops, retail stores, and personal trainers through software creation and development.</strong> Below are some of my most notable projects:
@@ -81,8 +81,8 @@
   <a href="https://www.pedroromani.com.br" target="_blank">www.pedroromani.com.br</a>
 </p>
 
-<h2>Fun Facts</h2>
 <p>
+  Fun Facts <br>
   I presented <strong>SoNota</strong>, my technical high school final project, which was selected as one of the 7 best projects in the final evaluation.<br><br>
   I was recommended by FIAP School for helping students who struggled with English.
   I took <strong>private English lessons for 3 years</strong>. Today, I can speak, understand, and read English at an advanced level.
@@ -90,7 +90,7 @@
   I enjoy studying mathematics, logic, and human behavior.
 </p>
 
-<h3>Currently learning:</h3>
+<p>Currently learning:</p>
 <div>
   <img align="center" alt="gmilanezz-sql" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
   <img align="center" alt="gmilanezz-python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
