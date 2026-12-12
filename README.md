@@ -52,9 +52,7 @@
 
 ##
 
-<h1 style="font-size: 3rem; font-family: 'Inter', sans-serif; font-weight: 600;">
-  <img src="https://flagcdn.com/w40/us.png" width="24" alt="USA flag"> Gabriel Milanez' README:
-</h1>
+  <img src="https://flagcdn.com/w40/us.png" width="24" alt="USA flag">
 
 <p>
   Hello there! My name is Gabriel Milanez, but you can simply call me Milanez. I'm 18 years old, born and raised in São Paulo, Brazil <img src="https://flagcdn.com/w40/br.png" width="20" alt="Brazil flag">. I graduated from FIAP School with a technical high school diploma in Computing, and I'm currently pursuing an associate degree in Cybersecurity at FIAP. <strong>Throughout my learning journey, I've contributed to the financial and professional growth of auto repair shops, retail stores, and personal trainers through software creation and development. Below are some of my most notable projects:</strong>
