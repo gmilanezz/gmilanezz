@@ -2,7 +2,6 @@
 <h1 style="font-size: 3rem; font-family: 'Inter', sans-serif; font-weight: 600;">
   Resumo do Gabriel Milanez <img src="https://flagcdn.com/w40/br.png" width="20" alt="Brazil flag"> <br> <img src="https://flagcdn.com/w40/us.png" width="24" alt="USA flag"> Read my README below in english:
 </h1>
-<img src="https://flagcdn.com/w40/br.png" width="20" alt="Brazil flag">
 <p>
   Tenho 18 anos, sou formado no ensino médio técnico em Informática pela FIAP School e atualmente curso tecnólogo em Cibersegurança na FIAP. <strong>Ao longo da minha trajetória de aprendizado, contribuí para o crescimento financeiro e profissional de oficinas mecânicas, lojas e profissionais de educação física por meio da criação e do desenvolvimento de softwares.</strong> Abaixo estão alguns dos meus projetos mais relevantes:
 </p>
