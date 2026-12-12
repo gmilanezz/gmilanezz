@@ -33,7 +33,7 @@
 </p>
 
 <p>
-  Curiosidades:<br>
+  <strong>Curiosidades:</strong><br>
   Apresentei o <strong>SoNota</strong>, TCC do meu ensino médio técnico, que foi selecionado entre os 7 melhores projetos da banca final.<br><br>
   Fui recomendado pela FIAP School por ajudar alunos com dificuldades em inglês.
   Fiz aulas particulares de <strong>inglês por 3 anos</strong>. Hoje, converso, compreendo e leio em nível avançado.
@@ -41,7 +41,7 @@
   Gosto de estudar matemática, lógica e comportamento humano.
 </p>
 
-<p>Atualmente aprendendo:</p>
+<p><strong>Atualmente aprendendo:</strong></p>
 
 <div>
   <img align="center" alt="gmilanezz-sql" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
@@ -82,7 +82,7 @@
 </p>
 
 <p>
-  Fun Facts <br>
+  <strong>Fun Facts:</strong> <br>
   I presented <strong>SoNota</strong>, my technical high school final project, which was selected as one of the 7 best projects in the final evaluation.<br><br>
   I was recommended by FIAP School for helping students who struggled with English.
   I took <strong>private English lessons for 3 years</strong>. Today, I can speak, understand, and read English at an advanced level.
@@ -90,7 +90,7 @@
   I enjoy studying mathematics, logic, and human behavior.
 </p>
 
-<p>Currently learning:</p>
+<p><strong>Currently learning:</strong></p>
 <div>
   <img align="center" alt="gmilanezz-sql" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
   <img align="center" alt="gmilanezz-python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
